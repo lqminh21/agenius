@@ -1,0 +1,9 @@
+{
+  "name": "agenius",
+  "version": "0.1.0",
+  "description": "Bộ skill giúp AI agent thực hiện các giai đoạn của SDLC.",
+  "author": {
+    "name": "minhlq"
+  },
+  "keywords": ["skills", "sdlc", "discovery"]
+}

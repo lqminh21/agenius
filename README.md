@@ -32,3 +32,8 @@ codex plugin add agenius@agenius
 
 Script tạo junction từ `~/.claude/skills` và `~/.agents/skills` tới từng skill trong repo, nên thay đổi trong repo có hiệu lực ngay, không cần cài lại.
 
+## Danh sách skill
+
+### Discovery
+
+- [clarify](skills/clarify/SKILL.md): làm rõ yêu cầu mơ hồ, xác định ai gặp vấn đề gì, vì sao.

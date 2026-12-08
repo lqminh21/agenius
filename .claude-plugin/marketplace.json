@@ -1,0 +1,14 @@
+{
+  "name": "agenius",
+  "owner": {
+    "name": "minhlq"
+  },
+  "description": "Marketplace của Agenius, dùng cho Claude Code và Codex.",
+  "plugins": [
+    {
+      "name": "agenius",
+      "source": "./",
+      "description": "Bộ skill giúp AI agent thực hiện các giai đoạn của SDLC."
+    }
+  ]
+}
